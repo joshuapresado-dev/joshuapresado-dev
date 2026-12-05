@@ -174,6 +174,6 @@ I'm particularly interested in opportunities where I can combine analytical prob
 ## 📫 Connect With Me
 
 - **GitHub:** [joshuapresado](https://github.com/joshuapresado-dev/)
-- **LinkedIn:** [Joshua Presado]([https://www.linkedin.com/in/joshua-presado-5278113b5/])
+- **LinkedIn:** [Joshua Presado](https://www.linkedin.com/in/joshua-presado-5278113b5/)
 
 Thanks for visiting my portfolio! Feel free to explore my repositories and follow along as I continue developing my skills in data analytics and engineering.
