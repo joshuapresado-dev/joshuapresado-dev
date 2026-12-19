@@ -1,7 +1,7 @@
 # Hi, I'm Joshua Presado
-### Aspiring Data Analyst | Analytics Engineering | Data Engineering
+### Aspiring Data Analyst
 
-Welcome to my GitHub! I'm an aspiring data professional with an academic background in Physics and Mathematics and professional experience in financial operations.
+Welcome to my GitHub! I'm an aspiring data analyst professional with an academic background in Physics and Mathematics and professional experience in financial operations.
 
 I'm interested in using data to solve business problems, uncover trends, improve reporting processes, and build reliable data pipelines.
 
