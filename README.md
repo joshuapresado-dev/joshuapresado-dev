@@ -60,7 +60,7 @@ I'm particularly interested in:
 
 **Technologies:** PostgreSQL | SQL | Power BI | ETL | Medallion Architecture
 
-**Repository:** [End-to-End-Ravenstack-Churn-Analysis](https://github.com/joshuapresado/End-to-End-Ravenstack-Churn-Analysis)
+**Repository:** [End-to-End-Ravenstack-Churn-Analysis](https://github.com/joshuapresado-dev/End-to-End-Ravenstack-Churn-Analysis)
 
 **Objective:**
 
